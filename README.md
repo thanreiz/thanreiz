@@ -35,6 +35,10 @@ Full-stack developer and BS Computer Science student at **Pamantasan ng Lungsod 
 - **Program Committee — AWS User Group e:Novators PH** *(Apr 2026 – present)*. Lead organizer of Nova Launchpad 2026.
 - **Student Leader Volunteer — Data Engineering Pilipinas** *(Feb 2026 – present)*. Contributed to curriculum design for the first cohort, which selected 50 of 300 applicants; managed records for 5,000+ DataCamp Scholars.
 
+## Open Source
+
+- **Contributor — [Cra](https://github.com/crabrowser/cra)** *(Dec 2026 – present)*. Open-source browser for macOS and iOS with 1,500+ GitHub stars. Fixed on-device page translation on macOS so languages already installed no longer trigger Apple's download pop-up; merged upstream with new tests ([crabrowser/cra#2413](https://github.com/crabrowser/cra/pull/2413)). *Swift.*
+
 ## Speaking
 
 - OpenAI Codex Meetup — *Creating WAIS with Codex*
