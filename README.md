@@ -15,7 +15,7 @@
 
 Full-stack developer and BS Computer Science student at **Pamantasan ng Lungsod ng Maynila (PLM)**, studying as a **DOST-SEI undergraduate scholar**. I build web and mobile applications end to end — from UI/UX design in Figma to tested, deployed production code — and lead technical teams in student organizations and hackathons.
 
-**Open to junior and part-time software developer roles.**
+**Open to software engineering internships and junior or part-time developer roles.**
 
 ## Experience
 
