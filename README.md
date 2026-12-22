@@ -19,34 +19,43 @@ Full-stack developer and BS Computer Science student at **Pamantasan ng Lungsod 
 
 ## Experience
 
+- **Research Mentee — Pamantasan ng Lungsod ng Maynila** *(Sep 2026 – present)*
+  - Support a Computer Science PhD dissertation on academic scheduling: prepare the scheduling data, plot results in Python, organize the literature, and draw the study's figures.
 - **UI/UX Developer Intern — Omni-Channel Solutions** *(Jun 2026 – Aug 2026)*
   - Found a billing leak in an Amazon Seller Central integration during an audit of real production data ($120 leaked in May, $136 in the first 10 days of June).
   - Shipped an internal tool for the ads team that merges Merchantspring, Google Sheets, and Amazon Seller Central data, replacing manual per-client cross-referencing; led TDR/PDR planning and UI/UX design.
 - **Innovation Fellow, Strategy & Management Track — Eskwelabs** *(May 2026 – Aug 2026)*
-  - Built a synthetic hospital patient-flow dataset, EDA, and challenge brief now used by Data Analytics Cohort 10.
+  - Built an 800+ row synthetic patient-flow dataset based on Philippine hospital and Department of Health data, with EDA and a challenge brief now used by Data Analytics Cohort 10.
 
 ## Leadership
 
-- **Chief Technology Officer — START-DOST** *(Nov 2025 – present)*. Co-organizes TechStart, a monthly technical seminar series for DOST scholars; leads committee check-ins and task delegation.
-- **Campus Leader — Notion** *(Aug 2026 – present)*. Organizing Build with Notion 2027, planned as the first Notion Summit in the Philippines (Q1 2027).
-- **External Relations Lead — GDGoC PLM** *(Jun 2026 – present)*. Leads outreach to AI, automation, and workflow communities for joint events.
+- **Chief Technology Officer — START-DOST** *(Nov 2025 – present)*. Leads the 11-member Technology Department and co-organizes TechStart, a monthly emerging-tech seminar series open to everyone (3 sessions, 2,000 registrants, 600 attendees).
+- **Notion Campus Leader — Notion @ Pamantasan** *(Aug 2026 – present)*. Organizing Build with Notion 2027, planned as the first Notion Summit in the Philippines (Q1 2027).
+- **External Relations Lead — GDGoC PLM** *(Jun 2026 – Dec 2026)*. Led outreach to AI, automation, and workflow communities for joint events.
 - **Program Committee — AWS User Group e:Novators PH** *(Apr 2026 – present)*. Lead organizer of Nova Launchpad 2026.
-- **Student Leader Volunteer — Data Engineering Pilipinas** *(Feb 2026 – present)*. Contributed to curriculum design for the first cohort; managed records for 5,000+ DataCamp Scholars.
+- **Student Leader Volunteer — Data Engineering Pilipinas** *(Feb 2026 – present)*. Contributed to curriculum design for the first cohort, which selected 50 of 300 applicants; managed records for 5,000+ DataCamp Scholars.
 
 ## Speaking
 
 - OpenAI Codex Meetup — *Creating WAIS with Codex*
 - Sip&Scale × Notion — *Automated Workflow*
 - START-DOST TechStart October — *Think with AI*
+- AWS User Group e:Novators PH, Nova Launchpad — *Start with Proof*
+- Notion @ Pamantasan — *Building your Student OS with Notion*
+
+## Publications
+
+- Baltazar, E. D., Gusto, L. Z., Intes, L. R., & Leal, W. (2026). *A web-based appointment scheduling and attendance tracking system for a small dental clinic.* Zenodo. [doi.org/10.5281/zenodo.24898333](https://doi.org/10.5281/zenodo.24898333)
 
 ## Technical Skills
 
 - **Languages:** Java, Python, Kotlin, TypeScript, JavaScript, Rust, C
-- **Frameworks:** React, React Native, Next.js, Jetpack Compose, Node.js, Tailwind CSS
+- **Frameworks:** React, React Native, Expo, Next.js, Jetpack Compose, Node.js, Tailwind CSS
 - **Data and infrastructure:** MySQL, Docker, Git, GitHub Actions, Vercel, Stellar SDK, Soroban
+- **Data analysis:** pandas, NumPy
 - **Testing:** Vitest, Playwright
 - **Design:** Figma, UI/UX auditing, Adobe Photoshop, Premiere Pro, After Effects
-- **Automation and AI tooling:** REST API integration and workflow automation (Notion, Google Calendar, Telegram, Messenger), Claude Code, context engineering
+- **Automation and AI tooling:** REST API integration and workflow automation (Notion, Google Calendar, Telegram, Messenger), OpenAI Responses API, Gemini API, Claude Code, context engineering
 
 <div align="center">
 
@@ -73,14 +82,14 @@ Full-stack developer and BS Computer Science student at **Pamantasan ng Lungsod 
       <a href="https://molarandco.vercel.app"><img src="assets/projects/molar-and-co.jpg" width="100%" alt="Molar &amp; Co. staff schedule dashboard" /></a>
       <h3><a href="https://github.com/thanreiz/dentalclinic">Molar &amp; Co.</a></h3>
       <b>Lead Developer and sole UI/UX Designer</b>
-      <p>Web-based appointment scheduling and attendance tracking system for a small dental clinic. Prevents double-bookings across web, Messenger, phone, and walk-in channels. Verified by 492 unit/integration tests and 33 end-to-end tests. Documented in a co-authored research paper at PLM (ResearchGate publication planned).</p>
+      <p>Web-based appointment scheduling and attendance tracking system for a small dental clinic. Prevents double-bookings across web, Messenger, phone, and walk-in channels. Verified by 492 unit/integration tests and 33 end-to-end tests. Documented in a co-authored <a href="https://doi.org/10.5281/zenodo.24898333">capstone paper on Zenodo</a>.</p>
       <sub><b>Stack:</b> Next.js, TypeScript, MySQL</sub><br/>
       <a href="https://molarandco.vercel.app">Live demo</a> · <a href="https://github.com/thanreiz/dentalclinic">Source code</a>
     </td>
     <td valign="top" width="50%">
       <a href="https://stellar-celerity.me"><img src="assets/projects/celerity.jpg" width="100%" alt="Celerity funder console" /></a>
       <h3><a href="https://github.com/thanreiz/Celerity">Celerity</a></h3>
-      <b>Blockchain and Full-Stack Developer · 2nd Place, Stellar APAC Hackathon 2026</b>
+      <b>Blockchain and Full-Stack Developer · 2nd Place (National), Stellar APAC Hackathon 2026</b>
       <p>Programmable disaster-relief disbursement on the Stellar network. Rust/Soroban escrow contract, 2-of-3 Ed25519 weather oracle, automatic payouts to registered farmers, and SEP-31 anchor cash-out to PHP. Live on testnet with 46/46 contract tests passing and a verified on-chain settlement cost of about ₱0.125.</p>
       <sub><b>Stack:</b> Rust (Soroban), React, Vite, Stellar</sub><br/>
       <a href="https://stellar-celerity.me">Live demo</a> · <a href="https://github.com/thanreiz/Celerity">Source code</a>
@@ -102,6 +111,16 @@ Full-stack developer and BS Computer Science student at **Pamantasan ng Lungsod 
       <p>Voice-activated productivity engine that combines Notion tasks and Google Calendar events into focused Telegram briefings, triggered through Siri Shortcuts and run four times daily on scheduled GitHub Actions.</p>
       <sub><b>Stack:</b> Node.js, GitHub Actions, Notion API, Google Calendar API, Telegram Bot API</sub><br/>
       <a href="https://github.com/thanreiz/side-quest-reminder/actions">Live workflow runs</a> · <a href="https://github.com/thanreiz/side-quest-reminder">Source code</a>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" colspan="2">
+      <a href="https://akop.vercel.app"><img src="assets/projects/akop.jpg" width="100%" alt="Akop hospital bill navigator" /></a>
+      <h3><a href="https://github.com/thanreiz/ux-ai-2026">Akop</a></h3>
+      <b>Full-Stack Developer and Project Manager · Codex × UX+AI Hackathon (Oct 2026)</b>
+      <p>Mobile-first web app that turns a photo of a Philippine hospital bill into an action plan: each charge explained in English or Taglish, applicable aid programs, remaining balance, and required documents. An OpenAI vision model reads the bill under a strict JSON schema and leaves unreadable amounts empty instead of guessing; a TypeScript rules engine decides aid eligibility, with a cited source per rule and 26 rules tests passing.</p>
+      <sub><b>Stack:</b> Next.js, TypeScript, OpenAI Responses API, Tailwind CSS, Vitest</sub><br/>
+      <a href="https://akop.vercel.app">Live demo</a> · <a href="https://github.com/thanreiz/ux-ai-2026">Source code</a>
     </td>
   </tr>
   <tr>
@@ -128,10 +147,10 @@ Full-stack developer and BS Computer Science student at **Pamantasan ng Lungsod 
 | **Grand Champion** | GDGoC PLM Innolympics 2026 | [WAIS](https://github.com/thanreiz/wais-inno) | Full-Stack Developer and Researcher | Kotlin, Jetpack Compose, Gemini API |
 | **Omni Special Award** | GDGoC PLM Innolympics 2026 | [WAIS](https://github.com/thanreiz/wais-inno) | Full-Stack Developer and Researcher | Kotlin, Jetpack Compose, Gemini API |
 | **Grand Champion** | FEU Tech ACM TechSprint 2026 | [Gabay](https://github.com/thanreiz/CrossCampus) | Full-Stack Developer and Project Manager | React, Three.js, Gemini Nano |
-| **2nd Place, APAC · Top 10 Finalist** | Stellar APAC Hackathon 2026 | [Celerity](https://github.com/thanreiz/Celerity) | Blockchain and Full-Stack Developer | Rust (Soroban), React, Vite |
+| **2nd Place (National) · Top 10 Finalist** | Stellar APAC Hackathon 2026 | [Celerity](https://github.com/thanreiz/Celerity) | Blockchain and Full-Stack Developer | Rust (Soroban), React, Vite |
 | **3rd Place (2nd Runner-Up)** | Build Over Nights 2026 (Kiro × Amazon Quick), Climate Change track | [AIDE-M](https://github.com/DavidBatoDev/mangrove) | Researcher | Next.js, MapLibre, FastAPI, PostGIS, Sentinel-2 data |
 | **Audience Choice Award (₱10,000)** | Build Over Nights 2026 (Kiro × Amazon Quick) | [AIDE-M](https://github.com/DavidBatoDev/mangrove) | Researcher | Next.js, MapLibre, FastAPI, PostGIS, Sentinel-2 data |
-| **Top 5 Finalist** (face-to-face pitching pending) | Velo × Noir Agentic Payment Hackathon | [Sailo](https://github.com/pdyntech/sailo) ([live](https://sailo.pdyntech.com)) | Developer (team of 3) | TypeScript, Stellar |
+| **3rd Place** | StellarPH Noir × Velo Hackathon | [Sailo](https://github.com/pdyntech/sailo) ([live](https://sailo.pdyntech.com)) | Developer (team of 3) | TypeScript, Stellar |
 
 <details>
 <summary><b>Other hackathon builds</b></summary>
@@ -150,13 +169,14 @@ Full-stack developer and BS Computer Science student at **Pamantasan ng Lungsod 
 ## Education and Scholarships
 
 - **BS Computer Science** — Pamantasan ng Lungsod ng Maynila *(2025 – 2029)*
-  - DOST-SEI Undergraduate Scholar (RA 7687) · Yoshii Family Inc. Scholar · DataCamp Scholar
+  - Dean's Lister · DOST-SEI Undergraduate Scholar (RA 7687) · Yoshii Family Inc. Scholar · DataCamp Scholar
 - **STEM Senior High School** — Jose Rizal University *(2019 – 2025)*
   - Type A Scholar · Editor-in-Chief Scholarship · High Honors
 
 ## Certifications
 
 - Google AI Professional Certificate — Google, June 2026
+- Google Advanced Data Analytics Professional Certificate — Google (Coursera), in progress; DTI × Google Scholarship
 
 ## GitHub Activity
 
