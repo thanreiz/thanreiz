@@ -37,7 +37,10 @@ Full-stack developer and BS Computer Science student at **Pamantasan ng Lungsod 
 
 ## Open Source
 
-- **Contributor — [Cra](https://github.com/crabrowser/cra)** *(Dec 2026 – present)*. Open-source browser for macOS and iOS with 1,500+ GitHub stars. Fixed on-device page translation on macOS so languages already installed no longer trigger Apple's download pop-up; merged upstream with new tests ([crabrowser/cra#2413](https://github.com/crabrowser/cra/pull/2413)). *Swift.*
+- **Contributor — [Cra](https://github.com/crabrowser/cra)** *(Dec 2026 – present)*. Open-source browser for macOS and iOS with 1,600+ GitHub stars. [3 pull requests merged](https://github.com/crabrowser/cra/pulls?q=is%3Apr+is%3Amerged+author%3Athanreiz), written in Swift with tests:
+  - **Spaces:** deleting an empty Space can now be undone with ⌘Z, which restores its place, name, icon, theme, and profile ([#2482](https://github.com/crabrowser/cra/pull/2482)).
+  - **Tooltips:** shortcut keys in tooltips press down as the user holds them ([#2450](https://github.com/crabrowser/cra/pull/2450)).
+  - **Translation:** translating a page on macOS no longer opens Apple's download pop-up when the languages are already installed ([#2413](https://github.com/crabrowser/cra/pull/2413)).
 
 ## Speaking
 
