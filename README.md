@@ -37,7 +37,10 @@ Full-stack developer and BS Computer Science student at **Pamantasan ng Lungsod 
 
 ## Open Source
 
-- **Contributor — [Cra](https://github.com/crabrowser/cra)** *(Dec 2026 – present)*. Open-source browser for macOS and iOS with 1,600+ GitHub stars. [3 pull requests merged](https://github.com/crabrowser/cra/pulls?q=is%3Apr+is%3Amerged+author%3Athanreiz), written in Swift with tests:
+- **Contributor — [Cra](https://github.com/crabrowser/cra)** *(Dec 2026 – present)*. Open-source browser for macOS and iOS with 2,000+ GitHub stars. [9 pull requests merged](https://github.com/crabrowser/cra/pulls?q=is%3Apr+is%3Amerged+author%3Athanreiz), written in Swift with tests:
+  - **iPhone home logo:** can be dragged away from its place and springs back; fixed how it settles after slow drags and flicks ([#3095](https://github.com/crabrowser/cra/pull/3095), [#3036](https://github.com/crabrowser/cra/pull/3036), [#3032](https://github.com/crabrowser/cra/pull/3032)).
+  - **iPhone search:** the text in the search field now moves with the suggestions as the user scrolls ([#3096](https://github.com/crabrowser/cra/pull/3096)).
+  - **Picture in Picture and Split View:** tucked-away Picture in Picture windows stay at the screen edge when the video changes size, and double-clicking a Split View divider evens only the two adjacent panes ([#2965](https://github.com/crabrowser/cra/pull/2965), [#2554](https://github.com/crabrowser/cra/pull/2554)).
   - **Spaces:** deleting an empty Space can now be undone with ⌘Z, which restores its place, name, icon, theme, and profile ([#2482](https://github.com/crabrowser/cra/pull/2482)).
   - **Tooltips:** shortcut keys in tooltips press down as the user holds them ([#2450](https://github.com/crabrowser/cra/pull/2450)).
   - **Translation:** translating a page on macOS no longer opens Apple's download pop-up when the languages are already installed ([#2413](https://github.com/crabrowser/cra/pull/2413)).
@@ -56,7 +59,7 @@ Full-stack developer and BS Computer Science student at **Pamantasan ng Lungsod 
 
 ## Technical Skills
 
-- **Languages:** Java, Python, Kotlin, TypeScript, JavaScript, Rust, C
+- **Languages:** Java, Python, Kotlin, Swift, TypeScript, JavaScript, Rust, C
 - **Frameworks:** React, React Native, Expo, Next.js, Jetpack Compose, Node.js, Tailwind CSS
 - **Data and infrastructure:** MySQL, Docker, Git, GitHub Actions, Vercel, Stellar SDK, Soroban
 - **Data analysis:** pandas, NumPy
@@ -69,6 +72,7 @@ Full-stack developer and BS Computer Science student at **Pamantasan ng Lungsod 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![Swift](https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
@@ -144,6 +148,7 @@ Full-stack developer and BS Computer Science student at **Pamantasan ng Lungsod 
 
 ## More Projects
 
+- **[Kumusta](https://github.com/thanreiz/kumusta)** — Solo designer and developer. One-tap patient check-in after calendar events that gives the doctor a one-page summary, sharing only notes the patient approves. Hackathon prototype using synthetic data. *Next.js, TypeScript, Supabase, Tailwind CSS.* [Live app](https://kumusta-eight.vercel.app) · [Source code](https://github.com/thanreiz/kumusta)
 - **[PLManilaProf](https://plmprof.vercel.app)** — Anonymous, ad-free professor-rating directory for PLM students, with separate teaching and grading scores, content reporting, and a faculty right of reply. Independent student project, not affiliated with PLM. *TypeScript.* [Live site](https://plmprof.vercel.app)
 - **[START: Collections](https://github.com/dost-start/finance-igp)** — Solo full-stack developer. Official merchandise shop of START-DOST, built for the Finance team with Marketing, with GCash checkout, receipt verification (Tesseract.js OCR), and an admin back office for the finance team. *Next.js, Supabase (Postgres), Drizzle ORM, Vitest, Playwright.* Official launch planned for 2027. [Preview](https://start-shop-six.vercel.app) · [Source code](https://github.com/dost-start/finance-igp)
 
@@ -158,6 +163,7 @@ Full-stack developer and BS Computer Science student at **Pamantasan ng Lungsod 
 | **3rd Place (2nd Runner-Up)** | Build Over Nights 2026 (Kiro × Amazon Quick), Climate Change track | [AIDE-M](https://github.com/DavidBatoDev/mangrove) | Researcher | Next.js, MapLibre, FastAPI, PostGIS, Sentinel-2 data |
 | **Audience Choice Award (₱10,000)** | Build Over Nights 2026 (Kiro × Amazon Quick) | [AIDE-M](https://github.com/DavidBatoDev/mangrove) | Researcher | Next.js, MapLibre, FastAPI, PostGIS, Sentinel-2 data |
 | **3rd Place** | StellarPH Noir × Velo Hackathon | [Sailo](https://github.com/pdyntech/sailo) ([live](https://sailo.pdyntech.com)) | Developer (team of 3) | TypeScript, Stellar |
+| **3rd Place** | E-Konsulta Christmas Hackathon 2026 | [Kumusta](https://github.com/thanreiz/kumusta) ([live](https://kumusta-eight.vercel.app)) | Solo Designer and Developer | Next.js, TypeScript, Supabase |
 
 <details>
 <summary><b>Other hackathon builds</b></summary>
